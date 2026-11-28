@@ -1,0 +1,4 @@
+{"id":"l1","owner":"school","vlan":70,"from":"labs","to":"core","class":"campus","cost":4}
+{"id":"l2","owner":"grow","vlan":90,"from":"beds","to":"core","class":"production","cost":5}
+{"id":"l3","owner":"grow","vlan":90,"from":"core","to":"uplink","class":"production","cost":3}
+{"id":"l4","owner":"school","vlan":70,"from":"core","to":"port","class":"campus","cost":4}

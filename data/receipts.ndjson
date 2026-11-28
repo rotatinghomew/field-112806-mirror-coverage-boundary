@@ -1,0 +1,8 @@
+{"id":"o1","at":3,"kind":"applied","mirror":"m2","captureClass":null,"epoch":1}
+{"id":"o2","at":5,"kind":"seen","mirror":"m2","captureClass":"production","epoch":1}
+{"id":"o3","at":7,"kind":"applied","mirror":"m3","captureClass":null,"epoch":1}
+{"id":"o4","at":16,"kind":"fetch","mirror":"m2","captureClass":"production","epoch":1}
+{"id":"o5","at":17,"kind":"applied","mirror":"m4","captureClass":null,"epoch":2}
+{"id":"o6","at":21,"kind":"seen","mirror":"m4","captureClass":"campus","epoch":2}
+{"id":"o7","at":22,"kind":"withdrawn","mirror":"m3","captureClass":null,"epoch":1}
+{"id":"o8","at":23,"kind":"seen","mirror":"m4","captureClass":"production","epoch":2}

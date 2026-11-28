@@ -1,0 +1,3 @@
+{"id":"school-1","owner":"school","since":0,"until":50,"sensors":["sens-a","sens-b"],"modes":["meta","full"],"directions":["in","out"]}
+{"id":"grow-1","owner":"grow","since":0,"until":15,"sensors":["sens-a","sens-b"],"modes":["meta"],"directions":["in","out"]}
+{"id":"grow-2","owner":"grow","since":15,"until":50,"sensors":["sens-b","sens-c"],"modes":["meta"],"directions":["in"]}

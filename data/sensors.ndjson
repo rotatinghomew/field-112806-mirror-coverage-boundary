@@ -1,0 +1,3 @@
+{"id":"sens-a","capacity":8,"modes":["meta","full"],"reaches":["core","uplink","port"]}
+{"id":"sens-b","capacity":8,"modes":["meta"],"reaches":["core","beds","labs"]}
+{"id":"sens-c","capacity":4,"modes":["meta"],"reaches":["uplink","port"]}

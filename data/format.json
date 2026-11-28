@@ -1,0 +1,74 @@
+{
+  "links": {
+    "fields": [
+      "id",
+      "owner",
+      "vlan",
+      "from",
+      "to",
+      "class",
+      "cost"
+    ],
+    "references": []
+  },
+  "sensors": {
+    "fields": [
+      "id",
+      "capacity",
+      "modes",
+      "reaches"
+    ],
+    "references": []
+  },
+  "scopes": {
+    "fields": [
+      "id",
+      "owner",
+      "since",
+      "until",
+      "sensors",
+      "modes",
+      "directions"
+    ],
+    "references": []
+  },
+  "mirror": {
+    "fields": [
+      "id",
+      "link",
+      "direction",
+      "sensor",
+      "mode",
+      "epoch"
+    ],
+    "references": [
+      [
+        "link",
+        "links",
+        false
+      ],
+      [
+        "sensor",
+        "sensors",
+        false
+      ]
+    ]
+  },
+  "receipts": {
+    "fields": [
+      "id",
+      "at",
+      "kind",
+      "mirror",
+      "captureClass",
+      "epoch"
+    ],
+    "references": [
+      [
+        "mirror",
+        "mirror",
+        false
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{"id":"m1","link":"l1","direction":"in","sensor":"sens-a","mode":"full","epoch":1}
+{"id":"m2","link":"l2","direction":"in","sensor":"sens-a","mode":"meta","epoch":1}
+{"id":"m3","link":"l2","direction":"out","sensor":"sens-b","mode":"meta","epoch":1}
+{"id":"m4","link":"l3","direction":"in","sensor":"sens-c","mode":"meta","epoch":2}
+{"id":"m5","link":"l2","direction":"in","sensor":"sens-b","mode":"meta","epoch":2}
